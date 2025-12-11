@@ -1,0 +1,3 @@
+- [x] Update src/hooks/usePlacesAutocomplete.ts to include 'maps' in libraries when setting options
+- [x] Update src/components/Map.tsx to use importLibrary('maps') after options are set
+- [x] Test the application to ensure Google Maps loads without errors
